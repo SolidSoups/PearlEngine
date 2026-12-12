@@ -29,7 +29,7 @@ function Scene.GetRigidbody(entity) end
 function Scene.GetCamera(entity) end
 
 ---@param entity integer
----@return bool succesful
+---@return bool successful
 function Scene.SetMainCamera(entity) end
 
 ---@param path string path to the scene JSON file
